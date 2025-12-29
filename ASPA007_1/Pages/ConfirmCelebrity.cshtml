@@ -1,0 +1,25 @@
+﻿@page
+@model ASPA007_1.Pages.ConfirmCelebrityModel
+@{
+}
+
+<h2>New Celebrity</h2>
+
+<div style="display:flex; gap:20px;">
+    <img src="~/Photos/tmp/@Model.FileName"
+         style="max-height:250px; border-radius:8px;" />
+
+    <div>
+        <p><b>Name:</b> @Model.FullName</p>
+        <p><b>Nationality:</b> @Model.Nationality</p>
+
+        <form method="post">
+            <input type="hidden" asp-for="FullName" />
+            <input type="hidden" asp-for="Nationality" />
+            <input type="hidden" asp-for="FileName" />
+
+            <button type="submit" name="action" value="confirm">CONFIRMATION</button>
+            <button type="submit" name="action" value="cancel">CANCEL</button>
+        </form>
+    </div>
+</div>

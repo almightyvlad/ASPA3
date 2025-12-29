@@ -1,0 +1,12 @@
+﻿@page "{id:int}"
+@model ASPA007_1.Pages.CelebrityModel
+@{
+    ViewData["Title"] = Model.FullName;
+}
+
+<h2>@Model.FullName</h2>
+
+<div style="text-align:center;">
+    <img src="/Photo/@Model.FileName"
+         style="max-width: 80%; border-radius: 8px;" />
+</div>

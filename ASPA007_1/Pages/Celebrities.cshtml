@@ -1,0 +1,24 @@
+﻿@page
+@model ASPA007_1.Pages.CelebritiesModel
+@{
+}
+
+<h2>@CelebrityAPI.Titles.Head</h2>
+
+<div class="text-center">
+
+    <a asp-page="/AddCelebrity">
+        <img src="/brilliant.jpg" style="width:150px; cursor:pointer;" />
+    </a>
+
+    @foreach (var celebrity in Model.Photos)
+    {
+        <div style="display:inline-block; margin:10px; text-align:center;">
+            <a asp-page="/Celebrity" asp-route-id="@celebrity.Id">
+                <img src="/Photo/@celebrity.FileName"
+                     style="max-width:200px; border-radius:6px; cursor:pointer;" />
+            </a>
+            <div>@celebrity.FullName</div>
+        </div>
+    }
+</div>

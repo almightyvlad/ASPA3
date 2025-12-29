@@ -1,0 +1,7 @@
+{
+  "Celebrities": {
+    "PhotosRequestPath":  "/Photos",
+    "PhotosFolder": "C:\\Users\\vlad\\source\\repos\\ASPA3\\ASPA007_1\\Photos",
+    "ConnectionString": "Server=172.20.10.3,1433;Database=ASPA;User Id=sa;Password=yourStrong(\\!)Password;TrustServerCertificate=True;"
+  }
+}
